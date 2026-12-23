@@ -6,7 +6,7 @@
 
 Software engineer · Open-source builder
 
-Founder of [Velella](https://github.com/velella-sh). Focused on deterministic static analysis, software lifecycle specifications, and agent-native developer tooling.
+Founder of [Velella](https://github.com/velella-sh). I build tools that show what in your code is about to stop working, for developers and their coding agents.
 
 <br>
 
@@ -20,6 +20,16 @@ Founder of [Velella](https://github.com/velella-sh). Focused on deterministic st
 
 ---
 
+### Upstream
+
+Fixes merged into projects I don’t maintain.
+
+- [jackc/pgx](https://github.com/jackc/pgx/pull/2679): keep multidimensional array dimensions in `CopyFrom`
+- [nats-io/nats.go](https://github.com/nats-io/nats.go/pull/2182): preserve the ordered consumer heartbeat in JetStream
+- [apache/datafusion-comet](https://github.com/apache/datafusion-comet/pull/7004): remove duplicated split list-array construction
+
+---
+
 ### On the workbench
 
 A few things I’m building for people and the agents they work with.
@@ -29,7 +39,7 @@ A few things I’m building for people and the agents they work with.
   <img src="https://raw.githubusercontent.com/velella-sh/ebb/main/.github/assets/mark-day.svg" width="32" align="absmiddle" alt="Ebb logo">
 </picture>&nbsp;<a href="https://github.com/velella-sh/ebb">Ebb</a> — Nothing ships forever. Everything ebbs.</h3>
 
-The open, zero-dependency almanac of software end-of-life. 752 verified rules across 25 ecosystems citing authoritative evidence, keyed by `purl` and `vers` specifications. Runs offline.
+Tells you when a package, runtime or image reaches end-of-life, and cites a source for every rule. 3,000+ rules across 28 registries. Works offline.
 
 <sub>CLI · Dataset · Almanac · Offline-first</sub>
 
@@ -38,7 +48,7 @@ The open, zero-dependency almanac of software end-of-life. 752 verified rules ac
   <img src="https://raw.githubusercontent.com/velella-sh/offing/main/.github/assets/mark-day.svg" width="32" align="absmiddle" alt="Offing logo">
 </picture>&nbsp;<a href="https://github.com/velella-sh/offing">Offing</a> — Keep end-of-life in the offing, not in production.</h3>
 
-Continuous detection of deprecated runtimes, packages, and APIs across 25+ ecosystems. Pinpoints exact file and line sources with verified authoritative evidence. Local-first and agent-native via MCP.
+Scans your repository and points to the exact file and line that depends on something deprecated or end-of-life. Your code stays on your machine.
 
 <sub>CLI · MCP server · Scanner · Agent tooling</sub>
 
@@ -47,7 +57,7 @@ Continuous detection of deprecated runtimes, packages, and APIs across 25+ ecosy
   <img src="https://raw.githubusercontent.com/velella-sh/mizzen/main/.github/assets/mark-day.svg" width="32" align="absmiddle" alt="Mizzen logo">
 </picture>&nbsp;<a href="https://github.com/velella-sh/mizzen">Mizzen</a> — The mast behind the sail.</h3>
 
-A deterministic documentation engine producing byte-for-byte reproducible static sites. Preserves exact source position mapping on every HTML node for agent self-healing.
+Builds documentation sites: the same input always gives the same output, and every piece of text can be traced back to its source line.
 
 <sub>Pre-alpha · Static-site engine · Agent tooling</sub>
 
@@ -56,7 +66,7 @@ A deterministic documentation engine producing byte-for-byte reproducible static
   <img src="https://raw.githubusercontent.com/velella-sh/lateen/main/.github/assets/mark-day.svg" width="32" align="absmiddle" alt="Lateen logo">
 </picture>&nbsp;<a href="https://github.com/velella-sh/lateen">Lateen</a> — Set the sail. Let the docs carry.</h3>
 
-An editorial documentation theme built on Mizzen for humans and AI agents. Pure design token configuration, works without JavaScript, WCAG 2.2 AA accessible, and native RTL support.
+A documentation theme for Mizzen that reads well for people and AI agents. Works without JavaScript, supports right-to-left languages, and is tested against WCAG 2.2 AA.
 
 <sub>Design tokens · WCAG 2.2 AA · RTL · Editorial theme</sub>
 
