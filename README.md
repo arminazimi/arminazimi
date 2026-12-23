@@ -20,16 +20,6 @@ Founder of [Velella](https://github.com/velella-sh). I build tools that show wha
 
 ---
 
-### Upstream
-
-Fixes merged into projects I don’t maintain.
-
-- [jackc/pgx](https://github.com/jackc/pgx/pull/2679): keep multidimensional array dimensions in `CopyFrom`
-- [nats-io/nats.go](https://github.com/nats-io/nats.go/pull/2182): preserve the ordered consumer heartbeat in JetStream
-- [apache/datafusion-comet](https://github.com/apache/datafusion-comet/pull/7004): remove duplicated split list-array construction
-
----
-
 ### On the workbench
 
 A few things I’m building for people and the agents they work with.
