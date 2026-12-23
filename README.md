@@ -12,7 +12,7 @@ Founder of [Velella](https://github.com/velella-sh). Focused on deterministic st
 
 [![Website](https://img.shields.io/badge/Website-velella.sh-7AA89F?style=flat-square&labelColor=1F1F28)](https://velella.sh)
 [![Founder](https://img.shields.io/badge/Founder-velella--sh-7E9CD8?style=flat-square&labelColor=1F1F28)](https://github.com/velella-sh)
-[![Top Public Contributors](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fcommitters.top%2Firan_public&search=%3Ctr%5Cs%2Bid%3D%22arminazimi%22%5Cs%2A%3E%5Cs%2A%3Ctd%3E%5Cs%2A%28%5B0-9%5D%2B%29%5C.&replace=%23%241+Iran&flags=i&label=Top%20Contributor&color=E6C384&labelColor=1F1F28&style=flat-square)](https://committers.top/iran_public#arminazimi)
+[![Top Public Committers](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fcommitters.top%2Firan&search=%3Ctr%5Cs%2Bid%3D%22arminazimi%22%5Cs%2A%3E%5Cs%2A%3Ctd%3E%5Cs%2A%28%5B0-9%5D%2B%29%5C.&replace=%23%241+Iran&flags=i&label=Top%20Committer&color=E6C384&labelColor=1F1F28&style=flat-square)](https://committers.top/iran#arminazimi)
 [![Upstream Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aarminazimi%2520is%253Apr%2520is%253Amerged%2520is%253Apublic%2520-user%253Aarminazimi%2520-org%253Avelella-sh%26per_page%3D1&query=%24.total_count&suffix=%20merged%20PRs&label=Upstream%20Contributions&labelColor=1F1F28&color=7AA89F&style=flat-square)](https://github.com/search?q=author%3Aarminazimi+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aarminazimi+-org%3Avelella-sh&type=pullrequests)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Armin%20Azimi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armin-azimi/)
 
